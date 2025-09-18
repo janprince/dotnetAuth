@@ -1,0 +1,56 @@
+# User-specific files
+.idea/
+.vs/
+.vscode/
+
+# Windows Installer files
+Thumbs.db
+ehthumbs.db
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Dd]ist/
+[Dd]ebugServer/
+[Dd]ebugTest/
+[Dd]istro/
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+
+# Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Windows Installer files
+*.pdb
+*.cache
+*.log
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# JetBrains Rider
+.idea/
+
+# VS for Mac
+.vscode/
+
+# NPM packages
+node_modules/
+
+# VS Code settings
+.vscode/
